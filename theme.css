@@ -23,6 +23,9 @@
     --color-bg-page: #f4f4f4;       /* page background on activity/project pages */
     --color-bg-card: #ffffff;       /* white card/container background */
     --color-bg-overlay: rgba(74, 122, 110, 0.5); /* translucent header/hero overlay */
+    --color-home-background: #14134C;
+    --color-project-card: #ffffff;
+    --color-border: #000000;        /* thin black borders */
 
     /* Typography */
     --font-body: Arial, Helvetica, sans-serif;

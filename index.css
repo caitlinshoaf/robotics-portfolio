@@ -1,9 +1,9 @@
 @import url("./theme.css");
 
 body {
-    background-color: var(--color-primary);
+    background-color: var(--color-home-background);
     font-family: var(--font-body);
-    margin: 20px;
+    margin: 0;
 }
 
 /* **************************** */
@@ -53,6 +53,11 @@ body {
     display: flex;
     align-items: center;
     padding: 6rem 10% 2rem;
+    background-color: var(--color-home-background);
+    background-image: url("./images/engine.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
     color: var(--color-text-on-dark);
 }
 
@@ -116,6 +121,7 @@ body {
     padding-block: 5rem 2rem;
     max-width: 100%;
     margin-inline: 1.5rem;
+    background-color: var(--color-home-background);
 
     display: grid;
     gap: 1.5rem;
@@ -126,13 +132,14 @@ body {
 .project-card {
     padding: 5px;
     margin: 5px;
-    background-color: var(--color-accent);
+    background-color: var(--color-project-card);
+    border: 1px solid var(--color-border);
     border-radius: var(--radius);
     text-align: center;
 }
 
 .project-link {
-    color: var(--color-text-muted);
+    color: var(--color-home-background);
 }
 
 .project-title {
@@ -156,6 +163,8 @@ body {
     width: 100%;
     aspect-ratio: 4 / 3;
     object-fit: cover;
+    box-sizing: border-box;
+    border: 1px solid var(--color-border);
     border-radius: calc(var(--radius) - 4px);
 }
 
