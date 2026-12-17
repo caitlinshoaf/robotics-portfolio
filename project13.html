@@ -25,8 +25,6 @@
             <img src="./images/qtable.png" alt="Q-table used to store reinforcement learning scores">
         </div>
 
-        <h2 class="proj-header">Project 13: 1D Color Search</h2>
-
         <div class="proj-desc">
             <p>This project used reinforcement learning to find a goal state (a certain colored LEGO block) while avoiding boundaries. A sensor was attached to a motor; it slowly turned either left or right, detecting each LEGO block one by one. It built a Q-table to store data on how good each move was. For example, if it detected a pink block (neutral) and then a black block (boundary block, so negative) on the right, the right move from "pink" would be stored with a negative Q score. If it instead turned left and detected a green block (the goal state), the left move "pink" would then receive a very high positive Q score. The robot continued exploring and storing scores in the Q-table. It eventually learned which movements were the most beneficial and would quickly be able to find the goal state.</p>
             <p><a href="https://youtu.be/PhswzJYNuN0">Click here to see my project.</a></p>
